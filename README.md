@@ -1,0 +1,2 @@
+# delell
+scirpt
